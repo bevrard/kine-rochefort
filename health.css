@@ -945,8 +945,20 @@ textarea {
 }
 
 .benefits-vertical .benefit-item .benefit-title,
-.benefits-vertical .benefit-item p {
+.benefits-vertical .benefit-item p,
+.benefits-vertical .clinic-training {
     margin-left: 80px;
+}
+
+.benefits-vertical .clinic-icon {
+    position: absolute;
+    top: 0;
+    left: 0;
+    mix-blend-mode: multiply;
+}
+
+.clinic-training li + li {
+    margin-top: 6px;
 }
 
 .benefits-vertical .benefit-item:last-child:after {
